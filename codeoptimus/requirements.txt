@@ -1,0 +1,10 @@
+streamlit
+fastapi
+uvicorn
+groq
+python-dotenv
+pdfplumber
+docx2txt
+pydantic
+PyPDF2
+python-docx
